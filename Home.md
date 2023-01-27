@@ -1,5 +1,5 @@
 ## 📯 Introductie
-
+Ontwerp en maak een responsive website voor een startup. Op basis van een bestaand idee, concept of ontwerp ga je een responsive website ontwerpen en maken voor een opdrachtgever.
 
 ## 📯 Analyseren
 
